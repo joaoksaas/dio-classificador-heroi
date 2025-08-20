@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("8bit.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #1e6436;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  width: 320px;
+  border: 6px ridge #5c2c0c;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #ffd700;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px;
+  text-align: left;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+button {
+  background: #866213;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  width: 100%;
+}
+
+button:hover {
+  background: #c99b38;
+}
+
+#resultado {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffd700;
+}
